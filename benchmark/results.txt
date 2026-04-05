@@ -1,0 +1,42 @@
+============================================================
+rubert-mini-frida Inference Service — Benchmark Results
+============================================================
+
+[Sequential run]
+
+  End-to-end latency (wall clock)
+    p50  : 839.17 ms
+    p95  : 1255.58 ms
+    p99  : 1337.95 ms
+    mean : 898.73 ms
+    min  : 627.61 ms
+    max  : 1368.04 ms
+
+  Model inference time
+    p50  : 26.76 ms
+    p95  : 86.70 ms
+    p99  : 138.70 ms
+    mean : 34.24 ms
+    min  : 8.56 ms
+    max  : 146.80 ms
+
+[Concurrent run — 8 workers]
+  Total requests : 100
+  Elapsed        : 30.50 s
+  Throughput     : 3.28 RPS
+
+  End-to-end latency (wall clock)
+    p50  : 2400.08 ms
+    p95  : 2762.01 ms
+    p99  : 2916.16 ms
+    mean : 2384.18 ms
+    min  : 1214.71 ms
+    max  : 3021.56 ms
+
+  Model inference time
+    p50  : 77.93 ms
+    p95  : 220.81 ms
+    p99  : 483.69 ms
+    mean : 96.89 ms
+    min  : 19.84 ms
+    max  : 503.22 ms
